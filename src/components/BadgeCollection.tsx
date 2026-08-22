@@ -1,0 +1,1 @@
+export { BadgeCollection } from "./Badge";

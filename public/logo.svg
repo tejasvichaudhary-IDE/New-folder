@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Certily">
+  <circle cx="32" cy="32" r="30" fill="#14172E"/>
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#8A7BBB" stroke-width="2"/>
+  <path d="M42 22.5c-2.4-3.2-6.4-5.2-10.8-5.2C22.6 17.3 16 24 16 32s6.6 14.7 15.2 14.7c4.4 0 8.4-2 10.8-5.2" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="44.5" cy="32" r="4.2" fill="#57F0EE"/>
+</svg>
